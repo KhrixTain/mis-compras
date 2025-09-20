@@ -1,0 +1,15 @@
+/* Estilos mínimos móviles */
+:root {
+  --pad: 12px;
+}
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+.card { border-radius: 14px; }
+.list-group-item { display: grid; grid-template-columns: 1fr auto; gap: .5rem; align-items: center; }
+.item-datos { display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem; }
+.item-nombre { font-weight: 600; }
+.item-precio { font-variant-numeric: tabular-nums; }
+.item-acciones { display: flex; gap: .5rem; }
+.btn-icon { padding: .375rem .5rem; }
+input#precio { font-variant-numeric: tabular-nums; }
